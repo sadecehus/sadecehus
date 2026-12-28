@@ -8,7 +8,7 @@
 </picture>
 
 
-- 🔭 I'm currently working on **Backend Development - SQL**
+- 🔭 I'm currently working on **Secure Code Development**
 
 - 🌱 I'm currently learning **Cyber Security , Spring Boot**
 
